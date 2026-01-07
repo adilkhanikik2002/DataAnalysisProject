@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|c:\\users\\laptop\\source\\repos\\simplelogin\\simplelogin\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|solutionrelative:simplelogin\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\sign up.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|solutionrelative:simplelogin\\sign up.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|c:\\users\\laptop\\source\\repos\\simplelogin\\simplelogin\\sign up.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|solutionrelative:simplelogin\\sign up.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|c:\\users\\laptop\\source\\repos\\simplelogin\\simplelogin\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{EC314B39-1910-4F5D-8F09-1BC48631C1B9}|simplelogin\\simplelogin.vbproj|solutionrelative:simplelogin\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sign up.vb",
+              "DocumentMoniker": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Sign up.vb",
+              "RelativeDocumentMoniker": "simplelogin\\Sign up.vb",
+              "ToolTip": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Sign up.vb",
+              "RelativeToolTip": "simplelogin\\Sign up.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-05-21T01:45:41.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Form1.vb",
+              "RelativeDocumentMoniker": "simplelogin\\Form1.vb",
+              "ToolTip": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Form1.vb",
+              "RelativeToolTip": "simplelogin\\Form1.vb",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAwwBUAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-05-21T01:41:08.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sign up.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Sign up.vb",
+              "RelativeDocumentMoniker": "simplelogin\\Sign up.vb",
+              "ToolTip": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Sign up.vb [Design]",
+              "RelativeToolTip": "simplelogin\\Sign up.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-05-21T01:29:24.163Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Form1.vb",
+              "RelativeDocumentMoniker": "simplelogin\\Form1.vb",
+              "ToolTip": "C:\\Users\\Laptop\\source\\repos\\simplelogin\\simplelogin\\Form1.vb [Design]",
+              "RelativeToolTip": "simplelogin\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-04-02T00:04:55.866Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
