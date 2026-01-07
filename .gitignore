@@ -1,7 +1,5 @@
 # Visual Studio
 .vs/
-bin/
-obj/
 *.user
 *.suo
 *.cache
@@ -11,3 +9,13 @@ obj/
 *.dll
 *.exe
 *.ide
+
+# Build folders
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+
+# Others
+*.log
