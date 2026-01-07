@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laptop\\source\\repos\\Login page\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBA5973-5666-4BAA-93B6-9D67104488F7}|Login page\\Login page.vbproj|c:\\users\\laptop\\source\\repos\\login page\\login page\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2FBA5973-5666-4BAA-93B6-9D67104488F7}|Login page\\Login page.vbproj|solutionrelative:login page\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FBA5973-5666-4BAA-93B6-9D67104488F7}|Login page\\Login page.vbproj|C:\\Users\\Laptop\\source\\repos\\Login page\\login page\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2FBA5973-5666-4BAA-93B6-9D67104488F7}|Login page\\Login page.vbproj|solutionrelative:login page\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Laptop\\source\\repos\\Login page\\Login page\\Form1.vb",
+              "RelativeDocumentMoniker": "Login page\\Form1.vb",
+              "ToolTip": "C:\\Users\\Laptop\\source\\repos\\Login page\\Login page\\Form1.vb [Design]",
+              "RelativeToolTip": "Login page\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-04-01T18:38:52.901Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Laptop\\source\\repos\\Login page\\Login page\\Form1.vb",
+              "RelativeDocumentMoniker": "Login page\\Form1.vb",
+              "ToolTip": "C:\\Users\\Laptop\\source\\repos\\Login page\\Login page\\Form1.vb",
+              "RelativeToolTip": "Login page\\Form1.vb",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-04-01T19:41:09.929Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

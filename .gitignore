@@ -1,2 +1,13 @@
-node_modules/
-.vscode/
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dbmdl
+*.pdb
+*.opendb
+*.dll
+*.exe
+*.ide
